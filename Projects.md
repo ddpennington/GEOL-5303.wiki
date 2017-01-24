@@ -1,0 +1,1 @@
+Please add any projects that you come across that are developing technologies for earth and environmental science - or other sciences if you think they may be relevant to earth and environmental science.
