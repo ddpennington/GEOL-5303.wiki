@@ -1,0 +1,1 @@
+This page is for communities (broader than one project).
