@@ -10,3 +10,7 @@ List of teams and team members:
 * Kyle Deatrick
 * Kelsey Mason 
 * Victor Garcia 
+
+#Team 2 Dust Bornes
+* Julio Ceniceros
+* Esenam Ziwu
