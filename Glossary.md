@@ -7,5 +7,7 @@ The glossary is for data and computing terms that are unfamiliar. Anyone can add
  
 4. 4D seismic data- involves acquisition, processing, and interpretation of repeated seismic surveys over a producing hydrocarbon field.
 5. Arrival time- the elapsed time between the release of seismic energy from a source and its arrival at the receiver.
+
 6.Body wave-A wave that propagates through a medium rather than along an interface. P-waves and S-waves are examples of body waves.
+
 7.attenuation-The loss of energy or amplitude of waves as they pass through media. Seismic waves lose energy through absorption, reflection and refraction at interfaces, mode conversion and spherical divergence, or spreading of the wave.
