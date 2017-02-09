@@ -2,3 +2,4 @@ The glossary is for data and computing terms that are unfamiliar. Anyone can add
 
 # Command Line:
 1. CD - Change Directory
+2. Refraction-the fact or phenomenon of light, radio waves, etc., being deflected in passing obliquely through the interface between one medium and another or through a medium of varying density.
