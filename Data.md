@@ -2,7 +2,7 @@ This page is for data sources that you identify, that others may not know about.
 [Name of source](url of source)  
 Geophysics Schlumberger Oilfield Glossary-http://www.glossary.oilfield.slb.com/en/Disciplines/Geophysics.aspx
 
-[Name of source](url of source)
+[BAID Research Sites App](http://irpsrvgis25.utep.edu/baidresearchsites/)
 BAID Research Sites App-http://irpsrvgis25.utep.edu/baidresearchsites/
 
 [Name of source](url of source)
