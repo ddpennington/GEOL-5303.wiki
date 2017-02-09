@@ -6,3 +6,5 @@ The glossary is for data and computing terms that are unfamiliar. Anyone can add
 3. seismic reflection- the use of p-waves velocities in different medias to 3D profiles of the ground beneath.
  
 4. 4D seismic data- involves acquisition, processing, and interpretation of repeated seismic surveys over a producing hydrocarbon field.
+5. Arrival time- the elapsed time between the release of seismic energy from a source and its arrival at the receiver.
+6. 
