@@ -3,10 +3,6 @@ This page is for data sources that you identify, that others may not know about.
 
 [Geophysics Schlumberger Oilfield Glossary](http://www.glossary.oilfield.slb.com/en/Disciplines/Geophysics.aspx)
 
-[BAID Research Sites App](http://irpsrvgis25.utep.edu/baidresearchsites/)
-
-[BAID Coastal Erosion Viewer](http://irpsrvgis25.utep.edu/BaidCoastalErosion/)
-
 [Arctic Data at Earth Observing Laboratory](http://arctic.eol.ucar.edu/)
 
 [Arctic Research Mapping Application](http://armap.org/)
