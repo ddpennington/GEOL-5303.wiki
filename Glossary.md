@@ -5,4 +5,4 @@ The glossary is for data and computing terms that are unfamiliar. Anyone can add
 2. Refraction-the fact or phenomenon of light, radio waves, etc., being deflected in passing obliquely through the interface between one medium and another or through a medium of varying density.
 3. seismic reflection- the use of p-waves velocities in different medias to 3D profiles of the ground beneath.
  
-4.4D seismic data- involves acquisition, processing, and interpretation of repeated seismic surveys over a producing hydrocarbon field.
+4. 4D seismic data- involves acquisition, processing, and interpretation of repeated seismic surveys over a producing hydrocarbon field.
