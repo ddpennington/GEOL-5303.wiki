@@ -14,3 +14,7 @@ List of teams and team members:
 #Team 2 Dust Bornes
 * Julio Ceniceros
 * Esenam Ziwu
+
+# Enviro Sci Team
+* Stephen Escarzaga
+* Eahsan Shahriary
