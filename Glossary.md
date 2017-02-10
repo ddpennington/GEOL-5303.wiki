@@ -11,3 +11,7 @@ The glossary is for data and computing terms that are unfamiliar. Anyone can add
 6.Body wave-A wave that propagates through a medium rather than along an interface. P-waves and S-waves are examples of body waves.
 
 7.attenuation-The loss of energy or amplitude of waves as they pass through media. Seismic waves lose energy through absorption, reflection and refraction at interfaces, mode conversion and spherical divergence, or spreading of the wave.
+
+8. Sea Surface Radar-A transmit antenna sends out a 5 MHz signal out over the surface of the ocean, and a receive antenna collects the signal that is bounced back by the ocean waves. The antennas must be placed at least 200 feet away from each other so that their signals do not cause interference. The received signal is shifted by a process known as the Doppler effect. This same principal is used by a policeman with his radar gun that can tell how fast you are driving. Knowing the amount of Doppler shift tells us how fast the currents are moving offshore.
+
+9. 
