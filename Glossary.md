@@ -14,4 +14,4 @@ The glossary is for data and computing terms that are unfamiliar. Anyone can add
 
 8. Sea Surface Radar-A transmit antenna sends out a 5 MHz signal out over the surface of the ocean, and a receive antenna collects the signal that is bounced back by the ocean waves. The antennas must be placed at least 200 feet away from each other so that their signals do not cause interference. The received signal is shifted by a process known as the Doppler effect. This same principal is used by a policeman with his radar gun that can tell how fast you are driving. Knowing the amount of Doppler shift tells us how fast the currents are moving offshore.
 
-9. 
+9. **Digital Object Identifier (DOI)** - A digital object identifier **(DOI)** is a type of persistent identifier used to uniquely identify objects. The **DOI** system is particularly used for electronic documents such as journal articles. The primary goal of DOI process is to publish archived data sets using an accepted standard and to facilitate data set citation. The ability to cite data sets using DOIs will encourage ethical use of the free and open data archives. 
