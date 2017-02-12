@@ -2,8 +2,14 @@ The glossary is for data and computing terms that are unfamiliar. Anyone can add
 
 # Command Line:
 A command-line interface, also known as  console user interface, and character user interface (CUI), is a means of interacting with a computer program where the user issues commands to the program in the form of successive lines of text (command lines). This interfaced is used in many scientific and engineering tools. 
+
 # Digital Object Identifier (DOI):
 A digital object identifier(DOI) is a type of persistent identifier used to uniquely identify objects. The **DOI** system is particularly used for electronic documents such as journal articles. The primary goal of DOI process is to publish archived data sets using an accepted standard and to facilitate data set citation. The ability to cite data sets using DOIs will encourage ethical use of the free and open data archives. 
+
+Data assimilation: To integrate observational data from diverse resources with model assessment and forecasts.
+
+Real-time data: is the information that is provided immediately after collection.
+
 
 1. CD - Change Directory
 2. Refraction-the fact or phenomenon of light, radio waves, etc., being deflected in passing obliquely through the interface between one medium and another or through a medium of varying density.
