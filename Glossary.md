@@ -23,3 +23,9 @@ Real-time data: is the information that is provided immediately after collection
 7.attenuation-The loss of energy or amplitude of waves as they pass through media. Seismic waves lose energy through absorption, reflection and refraction at interfaces, mode conversion and spherical divergence, or spreading of the wave.
 
 8.  Sea Surface Radar-A transmit antenna sends out a 5 MHz signal out over the surface of the ocean, and a receive antenna collects the signal that is bounced back by the ocean waves. The antennas must be placed at least 200 feet away from each other so that their signals do not cause interference. The received signal is shifted by a process known as the Doppler effect. This same principal is used by a policeman with his radar gun that can tell how fast you are driving. Knowing the amount of Doppler shift tells us how fast the currents are moving offshore.
+
+**Data Science** - Also Known as data-driven science, is an interdisciplinary field about scientific methods, processes and systems to extract knowledge or insight from data in various forms, either structured or unstructured, similar to Knowledge Discovery in Databases.
+
+**Cloud Computing** - the practice of using a network of remote servers hosted on the internet to store, manage, and process data, rather than a local server on a personal computer.
+
+**Data Assimilation** - Data from diverse sources possibly distributed over the internet, with model assessments and forecasts.
