@@ -9,5 +9,10 @@ This page is for data sources that you identify, that others may not know about.
 
 [Global Terrestrial Network for Permafrost - Database](http://gtnpdatabase.org/)
 
+[ESRI Website](www.esri.com)
 
+[Clean RIde Mapper](http://traq-research.mcgill.ca/cycleapp/toronto/index.html)
 
+[TetraScience](http://tetrascience.com/)
+
+[National Center for Atmospheric Research](https://ncar.ucar.edu/)
