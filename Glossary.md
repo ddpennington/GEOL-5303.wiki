@@ -1,10 +1,12 @@
 The glossary is for data and computing terms that are unfamiliar. Anyone can add a term or a definition, as well as ask for clarification.
 
-# Command Line:
-A command-line interface, also known as  console user interface, and character user interface (CUI), is a means of interacting with a computer program where the user issues commands to the program in the form of successive lines of text (command lines). This interfaced is used in many scientific and engineering tools. 
 
-# Digital Object Identifier (DOI):
-A digital object identifier(DOI) is a type of persistent identifier used to uniquely identify objects. The **DOI** system is particularly used for electronic documents such as journal articles. The primary goal of DOI process is to publish archived data sets using an accepted standard and to facilitate data set citation. The ability to cite data sets using DOIs will encourage ethical use of the free and open data archives. 
+**Command-Line Interface** - also known as  console user interface, and character user interface (CUI), is a means of interacting with a computer program where the user issues commands to the program in the form of successive lines of text (command lines). This interfaced is used in many scientific and engineering tools. 
+
+**Digital Object Identifier (DOI)** -is a type of persistent identifier used to uniquely identify objects. The **DOI** system is particularly used for electronic documents such as journal articles. The primary goal of DOI process is to publish archived data sets using an accepted standard and to facilitate data set citation. The ability to cite data sets using DOIs will encourage ethical use of the free and open data archives. 
+
+**Internet of Things** - "Simply put, this is the concept of basically connecting any device with an on and off switch to the Internet (and/or to each other). This includes everything from cellphones, coffee makers, washing machines, headphones, and almost anything else you can think of.  This also applies to components of machines, for example a jet engine of an airplane or the drill of an oil rig. The analyst firm Gartner says that by 2020 there will be over 26 billion connected devices (some even estimate this number to be much higher, over 100 billion).  The IoT is a giant network of connected “things” (which also includes people).  The relationship will be between people-people, people-things, and things-things."
+       -*Forbes*
 
 Data assimilation: To integrate observational data from diverse resources with model assessment and forecasts.
 
