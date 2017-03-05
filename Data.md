@@ -21,4 +21,4 @@ This page is for data sources that you identify, that others may not know about.
 
 [The fractal nature of semantic web] (http://www.aaai.org/ojs/index.php/aimagazine/article/view/2161)
 
-[Geophysical Data to Geophysical Informatics.]http://dx.doi.org/10.5334/dsj-2015-013 )
+[Geophysical Data to Geophysical Informatics.](http://dx.doi.org/10.5334/dsj-2015-013)
