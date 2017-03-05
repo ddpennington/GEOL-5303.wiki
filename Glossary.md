@@ -38,3 +38,9 @@ Real-time data: is the information that is provided immediately after collection
 **Accuracies** -he degree to which the result of a measurement, calculation, or specification conforms to the correct value or a standard.
 **Spatial** Relative to space
 **Psammo pelitic** -is a metamorphosed fine-grained sedimentary rock, i.e. mudstone or siltstone. 
+
+**Data mining**: To examine large data-sets to find new insights and information
+
+**Machine learning**: A method of data analysis and model building that learn from data through algorithms. It helps to find hidden patterns in data. 
+
+**RMSE** : Root mean square error is a measure of the differences between true observed value and predicted value by model.
