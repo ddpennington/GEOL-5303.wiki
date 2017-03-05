@@ -31,3 +31,10 @@ Real-time data: is the information that is provided immediately after collection
 **Cloud Computing** - the practice of using a network of remote servers hosted on the internet to store, manage, and process data, rather than a local server on a personal computer.
 
 **Data Assimilation** - Data from diverse sources possibly distributed over the internet, with model assessments and forecasts.
+
+**Informatics** -the science of processing data for storage and retrieval; information science.
+
+**MLAs** Machine learning algorithms
+**Accuracies** -he degree to which the result of a measurement, calculation, or specification conforms to the correct value or a standard.
+**Spatial** Relative to space
+**Psammo pelitic** -is a metamorphosed fine-grained sedimentary rock, i.e. mudstone or siltstone. 
