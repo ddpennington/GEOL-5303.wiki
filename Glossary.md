@@ -44,3 +44,15 @@ Real-time data: is the information that is provided immediately after collection
 **Machine learning**: A method of data analysis and model building that learn from data through algorithms. It helps to find hidden patterns in data. 
 
 **RMSE** : Root mean square error is a measure of the differences between true observed value and predicted value by model.
+
+**Artificial Intelligence** : set of techniques for programming a computer so that it can reason about something that is not directly programmed (not terminator stuff).
+
+**Memex** : this is a conceptual data storage and retrieval system outlined by Vannevar Bush. Memex is intended to help people enhance their lives by providing access to the massive amount of knowledge already recorded.
+
+**Resource Description Framework** : standard model for data interchange on the web; it facilitates data merging even if underlying schema are different.
+
+**Ontology** : a set of concepts and categories in a subject area or domain that shows their properties and the relations between them.
+
+**Convolutional Neural Network (ConvNet)** : a type of feed-forward artificial neural network in which the connectivity pattern between its neurons is inspired by the organization of the animal visual cortex (i.e. layers are connected in sequential order, such that the input of a layer is the output of the previous one).
+
+***Support Vector Machines (SVM's)** : is a discriminative classifier formally defined by a separating hyperplane (i.e. given labeled training data (supervised learning), the algorithm outputs an optimal hyperplane which categorizes new examples).
