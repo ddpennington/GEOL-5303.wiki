@@ -58,3 +58,5 @@ Real-time data: is the information that is provided immediately after collection
 **Support Vector Machines (SVM's)** : is a discriminative classifier formally defined by a separating hyperplane (i.e. given labeled training data (supervised learning), the algorithm outputs an optimal hyperplane which categorizes new examples).
 
 **Algorithm** : a process or set of rules to be followed in calculations or other problem-solving operations, especially by a computer.
+
+**Satellite-Derived Bathymetry** : Water depth information (bathymetry) derived from optical remote-sensing data (imagery) collected from a satellite platform. Works under the assumption that different bands of light with be altered differently as they travel through water, strike ocean/lake bottom and return back to the sensor.  
