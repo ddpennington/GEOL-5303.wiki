@@ -56,3 +56,5 @@ Real-time data: is the information that is provided immediately after collection
 **Convolutional Neural Network (ConvNet)** : a type of feed-forward artificial neural network in which the connectivity pattern between its neurons is inspired by the organization of the animal visual cortex (i.e. layers are connected in sequential order, such that the input of a layer is the output of the previous one).
 
 **Support Vector Machines (SVM's)** : is a discriminative classifier formally defined by a separating hyperplane (i.e. given labeled training data (supervised learning), the algorithm outputs an optimal hyperplane which categorizes new examples).
+
+**Algorithm** : a process or set of rules to be followed in calculations or other problem-solving operations, especially by a computer.
