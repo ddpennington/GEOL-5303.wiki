@@ -8,6 +8,8 @@ The glossary is for data and computing terms that are unfamiliar. Anyone can add
 **Internet of Things** - "Simply put, this is the concept of basically connecting any device with an on and off switch to the Internet (and/or to each other). This includes everything from cellphones, coffee makers, washing machines, headphones, and almost anything else you can think of.  This also applies to components of machines, for example a jet engine of an airplane or the drill of an oil rig. The analyst firm Gartner says that by 2020 there will be over 26 billion connected devices (some even estimate this number to be much higher, over 100 billion).  The IoT is a giant network of connected “things” (which also includes people).  The relationship will be between people-people, people-things, and things-things."
        -*Forbes*
 
+**Deep Learning** - Deep learning is part of a broader family of machine learning methods based on learning representations of data. Deep learning is a branch of machine learning based on a set of algorithms that attempt to model high level abstractions in data. Research in this area attempts to make better representations and create models to learn these representations from large-scale unlabeled data.
+
 Data assimilation: To integrate observational data from diverse resources with model assessment and forecasts.
 
 Real-time data: is the information that is provided immediately after collection.
