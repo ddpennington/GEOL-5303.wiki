@@ -1,6 +1,11 @@
 The glossary is for data and computing terms that are unfamiliar. Anyone can add a term or a definition, as well as ask for clarification.
 
 
+Workflow: Process or sequence through which a data analyzing across dataset can be done.
+
+Area Under the Curve (AUC):  A measure of quality of predictive modelling. The perfect modelling has AUC equal to 1.
+
+
 **Command-Line Interface** - also known as  console user interface, and character user interface (CUI), is a means of interacting with a computer program where the user issues commands to the program in the form of successive lines of text (command lines). This interfaced is used in many scientific and engineering tools. 
 
 **Digital Object Identifier (DOI)** -is a type of persistent identifier used to uniquely identify objects. The **DOI** system is particularly used for electronic documents such as journal articles. The primary goal of DOI process is to publish archived data sets using an accepted standard and to facilitate data set citation. The ability to cite data sets using DOIs will encourage ethical use of the free and open data archives. 
