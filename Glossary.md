@@ -67,3 +67,13 @@ Real-time data: is the information that is provided immediately after collection
 **Algorithm** : a process or set of rules to be followed in calculations or other problem-solving operations, especially by a computer.
 
 **Satellite-Derived Bathymetry** : Water depth information (bathymetry) derived from optical remote-sensing data (imagery) collected from a satellite platform. Works under the assumption that different bands of light with be altered differently as they travel through water, strike ocean/lake bottom and return back to the sensor. These alterations can give researchers an idea as to the water depth. 
+
+**optimizing-to improve efficiency of retrieval or processing.
+
+**petrophysical analysis- is the study of physical and chemical rock properties and their interactions with fluids. A major application of petrophysics is in studying reservoirs for the hydrocarbon industry.
+
+**synthetic seismograms-is the primary means of obtaining this correlation. Velocity data from the sonic log (and the density log, if available) are used to create a synthetic seismic trace. 
+
+**cross plots- is synonym for scatter plots used primarily in the Earth Sciences and Social Sciences to describe a specialized chart that compares multiple measurements made at a single time or location along two or more axes. The axes of the plot are commonly linear, but may also be logarithmic.
+
+**substrata-an underlying layer or substance, in particular, a layer of rock or soil beneath the surface of the ground.
