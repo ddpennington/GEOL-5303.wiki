@@ -77,3 +77,15 @@ Real-time data: is the information that is provided immediately after collection
 **cross plots- is synonym for scatter plots used primarily in the Earth Sciences and Social Sciences to describe a specialized chart that compares multiple measurements made at a single time or location along two or more axes. The axes of the plot are commonly linear, but may also be logarithmic.
 
 **substrata-an underlying layer or substance, in particular, a layer of rock or soil beneath the surface of the ground.
+
+**Dataflow Model** : graphical representation of the "flow" of data through an information system, modelling its process aspects.
+
+**Workflow Management Systems** : provides an infrastructure for the set-up, performance and monitoring of a defined sequence of tasks, arranged as a workflow application.
+
+**Taverna** : Taverna is an open source and domain-independent Workflow Management System – a suite of tools used to design and execute scientific workflows and aid in silico experimentation. 
+
+**Directed Acyclic Graph (DAC)** : is a finite directed graph with no directed cycles. That is, it consists of finitely many vertices and edges, with each edge directed from one vertex to another, such that there is no way to start at any vertex v and follow a consistently-directed sequence of edges that eventually loops back to v again. 
+
+**Abstract Workflows** : contains just information about what has to be done at each task along with information about how tasks are interconnected. There is no notion of how input data is actually delivered or how tasks are implemented. 
+
+**Concrete Workflows** : The mapping stage that annotates each of the tasks with information about the implementation and/or resources to be used. Information about method invocation and actual data exchange format is also defined.
