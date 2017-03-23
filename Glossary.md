@@ -89,3 +89,8 @@ Real-time data: is the information that is provided immediately after collection
 **Abstract Workflows** : contains just information about what has to be done at each task along with information about how tasks are interconnected. There is no notion of how input data is actually delivered or how tasks are implemented. 
 
 **Concrete Workflows** : The mapping stage that annotates each of the tasks with information about the implementation and/or resources to be used. Information about method invocation and actual data exchange format is also defined.
+
+**NIR Imagery** : Imagery composed of reflectance values in the near-infrared region of electromagnetic radiation
+
+**Temporal Resolution** : As opposed to spatial resolution, refers to the precision of a measurement with respect to time.
+
