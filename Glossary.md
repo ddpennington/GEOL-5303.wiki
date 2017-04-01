@@ -1,5 +1,9 @@
 The glossary is for data and computing terms that are unfamiliar. Anyone can add a term or a definition, as well as ask for clarification.
 
+Data visualization: presentation of data in graphical format. It helps to identify latent patterns and find new ideas in data.
+
+Biplot:  an exploratory graph with information of both variables and samples. Direction and length of vectors can be used for interpretation. For e.g. PCA biplot
+
 
 Workflow: Process or sequence through which a data analyzing across dataset can be done.
 
