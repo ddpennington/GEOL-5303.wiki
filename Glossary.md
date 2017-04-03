@@ -98,3 +98,7 @@ Real-time data: is the information that is provided immediately after collection
 
 **Temporal Resolution** : As opposed to spatial resolution, refers to the precision of a measurement with respect to time.
 
+**Data Exploration** : is the first step in data analysis and typically involves summarizing the main characteristics of a dataset. It is commonly conducted using visual analytics tools, but can also be done in more advanced statistical software, such as R.
+
+**Demographics** : statistical data relating to the population and particular groups within it.
+
