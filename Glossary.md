@@ -19,6 +19,17 @@ Area Under the Curve (AUC):  A measure of quality of predictive modelling. The p
 
 **Deep Learning** - Deep learning is part of a broader family of machine learning methods based on learning representations of data. Deep learning is a branch of machine learning based on a set of algorithms that attempt to model high level abstractions in data. Research in this area attempts to make better representations and create models to learn these representations from large-scale unlabeled data.
 
+**Data Provenance** - Data provenance documents the inputs, entities, systems, and processes that influence data of interest, in effect providing a historical record of the data and its origins.
+
+**Computational Kernels** – Is a user-defined accelerator routine that takes a given set of input data and returns the output data based on the given input.
+
+**Visual Cognition** – The main components of visual cognition are visual attention, visual working memory, and visual long-term memory. Visual cognition and deep learning can be combined to enhance AI and allow it to function along humans and their visual world. 
+
+**Veracity** - when veracity is applied to data it means that the data has some sort of reliability and validity behind it.  The creator of this data would be trusted and is known to created valid data.  
+
+**Data Connectors** - a data connector acts as a bridge between your database application and a platform, making your data appear as cloud data.
+
+
 Data assimilation: To integrate observational data from diverse resources with model assessment and forecasts.
 
 Real-time data: is the information that is provided immediately after collection.
