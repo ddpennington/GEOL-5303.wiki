@@ -17,6 +17,14 @@ This page is for data sources that you identify, that others may not know about.
 
 [National Center for Atmospheric Research](https://ncar.ucar.edu/)
 
+[Harris](HTTPS://WWW.HARRISGEOSPATIAL.COM/DOCS/SPECTRALHOURGLASSWIZARD.HTML)
+
+[The Accelerated Climate Modeling for Energy (ACME) project](HTTPS://CLIMATEMODELING.SCIENCE.ENERGY.GOV/PROJECTS/ACCELERATED-CLIMATE-MODELING-ENERGY)
+
+[The Texas Advanced Computing Center (TACC)](https://www.tacc.utexas.edu/)
+
+[Hazard Interaction Matrix](http://onlinelibrary.wiley.com/doi/10.1002/2013RG000445/abstract)
+
 [Machine reading system for assembling synthetic paleontological Database] (https://doi.org/10.1371/journal.pone.0113523)
 
 [The fractal nature of semantic web] (http://www.aaai.org/ojs/index.php/aimagazine/article/view/2161)
