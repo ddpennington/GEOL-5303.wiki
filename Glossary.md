@@ -119,3 +119,7 @@ Real-time data: is the information that is provided immediately after collection
 
 **Petascale** : refers to a computer system capable of reaching performance in excess of one petaflop, ie. one quadrillion floating point operations per second.
 
+**Semantic Web** : a proposed development of the World Wide Web in which data in web pages is structured and tagged in such a way that it can be read directly by computers.
+
+**Linked Data** : is a method of publishing structured data so that it can be interlinked and become more useful through semantic queries
+
