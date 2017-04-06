@@ -123,3 +123,5 @@ Real-time data: is the information that is provided immediately after collection
 
 **Linked Data** : is a method of publishing structured data so that it can be interlinked and become more useful through semantic queries
 
+**Artificial neural networks (ANNs)** : or connectionist systems are a computational model used in computer science and other research disciplines, which is based on a large collection of neural units(artificial neurons), loosely analogous to the observed behaviour of a biological brain's axons.
+
