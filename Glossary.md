@@ -125,3 +125,7 @@ Real-time data: is the information that is provided immediately after collection
 
 **Artificial neural networks (ANNs)** : or connectionist systems are a computational model used in computer science and other research disciplines, which is based on a large collection of neural units(artificial neurons), loosely analogous to the observed behaviour of a biological brain's axons.
 
+**Gamification** : the application of games or game-like elements, such as *point scoring*, *competition with others*, or *rules of play* to a task, to enhance participation and engagement. Gamification can help encourage participation in citizen science and crowdsourcing initiatives. Several initiatives also try to capitalize on the popularity of existing games, to encourage users to collect environmental data as they play.
+
+**Augmented Reality** : the use oftechnology to overlay digital information on an image viewed through a device, such as a cell phone.  
+
