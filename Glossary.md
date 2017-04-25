@@ -135,4 +135,6 @@ Big Data: A collection of large datasets.It refers to big volumes of information
 
 Metadata: Data that contains information about other types of data.
 
-Scripting: Refers to the executable section of code that automates a task.
+Scripting: It Refers to the executable section of code that automates a task.
+
+Data Cleaning: It refers to the careful process of changing data to ways it can be used.
