@@ -134,3 +134,5 @@ Kernel: It is the program called when a computer system is started. It is respon
 Big Data: A collection of large datasets.It refers to big volumes of information related to different topics. For example, commercial transactions, web behavior etc.
 
 Metadata: Data that contains information about other types of data.
+
+Scripting: Refers to the executable section of code that automates a task.
