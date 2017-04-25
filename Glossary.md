@@ -182,3 +182,5 @@ Cyberinfrastructure: It consists of computing systems. For example, data storage
 Computational Power: the speed that instructions are carried out and the amount of work accomplished by a computer system.
 
 Shell: It refers to an interactive user interface.The shell is the layer of programming that understands and executes the commands a user enters.
+
+Wiki: a website that allows anyone to delete, add, or edit content.
