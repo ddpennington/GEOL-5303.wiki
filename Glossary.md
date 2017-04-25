@@ -151,7 +151,7 @@ Hierarchical file system: A file that organizes data and program files in a top-
 
 Data: It refers to different types of information. For example, variables, alphanumeric characters, objects etc.
 
-Neighborhood statistics: using different size of nearby grid of selected area to do statistic analysis.
+**Neighborhood statistics**: using different size of nearby grid of selected area to do statistic analysis.
 
 **Data Visualization in Geochemistry**: Data visualization is a general term that describes any effort to help people understand the significance of data by placing it in a visual context. In geochemistry field, two major tools for visualization is GIS (geospatial related) or tools based on Language R (statistic plots)
 
@@ -174,3 +174,5 @@ Neighborhood statistics: using different size of nearby grid of selected area to
 **Virtual Reality(VR)**: Virtual reality typically refers to computer technologies that use virtual reality headsets to generate the realistic images, sounds and other sensations that replicate a real environment or create an imaginary setting. VR also simulates a user's physical presence in this environment by sensing the turning of head as well as body movement. It is achieved by building 3D models in computer, transfer and present it in two similar images shown at two eyes to provide "distance" information.
 
 **Scientific visualization**: Scientific visualization is primarily concerned with the visualization of three-dimensional phenomena (architectural, meteorological, medical, biological, etc.), where the emphasis is on realistic renderings of volumes, surfaces, illumination sources, and so forth, perhaps with a dynamic (time) component. It is a subset of computer graphics in computer science. And the purpose of scientific visualization is to graphically illustrate scientific data to enable scientists to understand, illustrate, and glean insight from their data.
+
+**Decision Tree**:A decision tree is a decision support tool that uses a tree-like graph or model of decisions and their possible consequences, including chance event outcomes, resource costs, and utility. It is one way to display an algorithm.
