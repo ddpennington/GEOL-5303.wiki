@@ -132,3 +132,5 @@ Real-time data: is the information that is provided immediately after collection
 Kernel: It is the program called when a computer system is started. It is responsible for managing hardware and system services.
 
 Big Data: A collection of large datasets.It refers to big volumes of information related to different topics. For example, commercial transactions, web behavior etc.
+
+Metadata: Data that contains information about other types of data.
