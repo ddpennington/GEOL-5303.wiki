@@ -133,24 +133,6 @@ Real-time data: is the information that is provided immediately after collection
 Contributor(s): Allan Leake and Adam Hughes
 A database is a collection of information that is organized so that it can be easily accessed, managed and updated.
 
-Data Base: It refers to a collection of data in a structured way that can be easily managed. It is the collection of schemas, tables, queries, reports, views, and other objects. Database is the base of data management and there are only databases as well as databases for different applications(e.g., ArcGIS can have seperate database for each project)
-
-Kernel: It is the program called when a computer system is started. It is responsible for managing hardware and system services.
-
-Big Data: A collection of large datasets.It refers to big volumes of information related to different topics. For example, commercial transactions, web behavior etc.
-
-Metadata: Data that contains information about other types of data. It has been widely used in large database to construct descriptions for the data which allow public utilization.
-
-Scripting: It Refers to the executable section of code that automates a task.
-
-Data Cleaning: It refers to the careful process of changing data to ways it can be used.
-
-Directory: It is a location for storing files on your computer.
-
-Hierarchical file system: A file that organizes data and program files in a top-to-bottom structure.
-
-Data: It refers to different types of information. For example, variables, alphanumeric characters, objects etc.
-
 **Neighborhood statistics**: using different size of nearby grid of selected area to do statistic analysis.
 
 **Data Visualization in Geochemistry**: Data visualization is a general term that describes any effort to help people understand the significance of data by placing it in a visual context. In geochemistry field, two major tools for visualization is GIS (geospatial related) or tools based on Language R (statistic plots)
@@ -173,18 +155,37 @@ Data: It refers to different types of information. For example, variables, alpha
 
 **Decision Tree**:A decision tree is a decision support tool that uses a tree-like graph or model of decisions and their possible consequences, including chance event outcomes, resource costs, and utility. It is one way to display an algorithm.
 
-Fuzzy Logic: A mathematical approach used in modern computing. It is base on the analysis of information based on degrees of truth instead of true or false.
+Fuzzy Logic: A mathematical approach used in modern computing. It relies on the analysis of information based on degrees of truth instead of true or false.
 
 Sensor Network: A group of tiny, typically battery-powered devices and wireless infrastructure that monitor and record conditions in many different environments 
 
-Cyberinfrastructure: It consists of computing systems. For example, data storage systems, advanced instruments and data repositories, visualization environments etc.
+Cyberinfrastructure: It consists of computing systems. For example, data storage systems, advanced instruments, data repositories and visualization environments etc.
 
-Computational Power: the speed that instructions are carried out and the amount of work accomplished by a computer system.
+Computational Power: The speed that instructions are carried out and the amount of work accomplished by a computer system.
 
-Shell: It refers to an interactive user interface.The shell is the layer of programming that understands and executes the commands a user enters.
+Shell: It refers to an interactive user interface. The shell is the layer of programming that understands and executes the commands a user enters.
 
 Wiki: A website that allows anyone to delete, add, or edit content.
 
-Data wrangling: It is the process of cleaning messy and complex data sets. It is done in order to provide an easy access for data Analisis.
+Data wrangling: It is the process of cleaning messy and complex data sets. It is done in order to provide easy access for data Analisis.
 
-Data Structure: This term refers to the format for organizing and storing data. General data structure types include the array, the file, the record, the table, the tree, and so on.
+Data Structure: This term refers to the format for organizing and storing data. General data structure types include the array, the file, the record, the table, the tree etc.
+
+Data Base: It refers to a collection of data in a structured way that can be easily managed. It is the collection of schemas, tables, queries, reports, views, and other objects. Database is the foundation for data management and there are only databases as well as databases for different applications(e.g., ArcGIS can have separate database for each project)
+
+Kernel: The action of which a computer system is started and directed to a home screen. It is responsible for managing hardware and system services.
+
+Big Data: A collection of large datasets. It refers to big volumes of information related to different topics. For example, commercial transactions, web behavior etc.
+
+Metadata: Data that contains information about other types of data. It has been widely used in large databases to construct descriptions for the data which allow public utilization.
+
+Scripting: It Refers to the executable section of code that automates a task.
+
+Data Cleaning: It refers to the careful process of changing data to ways it can be used.
+
+Directory: It is a location for storing files on your computer.
+
+Hierarchical file system: A file that organizes data and program files in a top-to-bottom structure.
+
+Data: It refers to different types of information. For example, variables, alphanumeric characters, objects etc.
+
