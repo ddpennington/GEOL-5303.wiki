@@ -129,3 +129,4 @@ Real-time data: is the information that is provided immediately after collection
 
 **Augmented Reality** : the use oftechnology to overlay digital information on an image viewed through a device, such as a cell phone.  
 
+Kernel It is the program called when a computer system is started. It is responsible of manage hardware and system services.
