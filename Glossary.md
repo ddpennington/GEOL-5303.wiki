@@ -133,13 +133,13 @@ Real-time data: is the information that is provided immediately after collection
 Contributor(s): Allan Leake and Adam Hughes
 A database is a collection of information that is organized so that it can be easily accessed, managed and updated.
 
-Data Base: It refers to a collection of data in a structured way that can be easily managed.
+Data Base: It refers to a collection of data in a structured way that can be easily managed. It is the collection of schemas, tables, queries, reports, views, and other objects. Database is the base of data management and there are only databases as well as databases for different applications(e.g., ArcGIS can have seperate database for each project)
 
 Kernel: It is the program called when a computer system is started. It is responsible for managing hardware and system services.
 
 Big Data: A collection of large datasets.It refers to big volumes of information related to different topics. For example, commercial transactions, web behavior etc.
 
-Metadata: Data that contains information about other types of data.
+Metadata: Data that contains information about other types of data. It has been widely used in large database to construct descriptions for the data which allow public utilization.
 
 Scripting: It Refers to the executable section of code that automates a task.
 
@@ -165,11 +165,7 @@ Data: It refers to different types of information. For example, variables, alpha
 
 **Citizen Science**:the collection and analysis of data relating to the natural world by members of the general public, typically as part of a collaborative project with professional scientists. In other words, the public participation in scientific research.
 
-**Database**: Database is an organized collection of data. It is the collection of schemas, tables, queries, reports, views, and other objects. Database is the base of data management and there are only databases as well as databases for different applications(e.g., ArcGIS can have seperate database for each project)
-
 **Histogram**: Histogram is an estimate of the probability distribution of a continuous variable (quantitative variable) and was first introduced by Karl Pearson. It is constructed by dividing the entire range of values into a series of intervals—and counting how many values fall into each interval. It can roughly assess the probability distribution of a given variable and is one of the simple way of data visualization.
-
-**Metadata**:a set of data that describes and gives information about other data. It has been widely used in large database to construct descriptions for the data which allow public utilization.
 
 **Virtual Reality(VR)**: Virtual reality typically refers to computer technologies that use virtual reality headsets to generate the realistic images, sounds and other sensations that replicate a real environment or create an imaginary setting. VR also simulates a user's physical presence in this environment by sensing the turning of head as well as body movement. It is achieved by building 3D models in computer, transfer and present it in two similar images shown at two eyes to provide "distance" information.
 
