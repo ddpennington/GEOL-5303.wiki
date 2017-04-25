@@ -178,3 +178,5 @@ Fuzzy Logic: A mathematical approach used in modern computing. It is base on the
 Sensor Network: A group of tiny, typically battery-powered devices and wireless infrastructure that monitor and record conditions in many different environments 
 
 Cyberinfrastructure: It consists of computing systems. For example, data storage systems, advanced instruments and data repositories, visualization environments etc.
+
+computational power: the speed that instructions are carried out and the amount of work accomplished by a computer system.
