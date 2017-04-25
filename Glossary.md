@@ -179,4 +179,6 @@ Sensor Network: A group of tiny, typically battery-powered devices and wireless 
 
 Cyberinfrastructure: It consists of computing systems. For example, data storage systems, advanced instruments and data repositories, visualization environments etc.
 
-computational power: the speed that instructions are carried out and the amount of work accomplished by a computer system.
+Computational Power: the speed that instructions are carried out and the amount of work accomplished by a computer system.
+
+Shell: It refers to an interactive user interface.The shell is the layer of programming that understands and executes the commands a user enters.
