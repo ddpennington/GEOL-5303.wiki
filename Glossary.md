@@ -183,4 +183,6 @@ Computational Power: the speed that instructions are carried out and the amount 
 
 Shell: It refers to an interactive user interface.The shell is the layer of programming that understands and executes the commands a user enters.
 
-Wiki: a website that allows anyone to delete, add, or edit content.
+Wiki: A website that allows anyone to delete, add, or edit content.
+
+Data wrangling: It is the process of cleaning messy and complex data sets. It is done in order to provide an easy access for data Analisis.
