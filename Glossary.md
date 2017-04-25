@@ -172,3 +172,7 @@ Data: It refers to different types of information. For example, variables, alpha
 **Scientific visualization**: Scientific visualization is primarily concerned with the visualization of three-dimensional phenomena (architectural, meteorological, medical, biological, etc.), where the emphasis is on realistic renderings of volumes, surfaces, illumination sources, and so forth, perhaps with a dynamic (time) component. It is a subset of computer graphics in computer science. And the purpose of scientific visualization is to graphically illustrate scientific data to enable scientists to understand, illustrate, and glean insight from their data.
 
 **Decision Tree**:A decision tree is a decision support tool that uses a tree-like graph or model of decisions and their possible consequences, including chance event outcomes, resource costs, and utility. It is one way to display an algorithm.
+
+Fuzzy Logic: A mathematical approach used in modern computing. It is base on the analysis of information based on degrees of truth instead of true or false.
+
+
