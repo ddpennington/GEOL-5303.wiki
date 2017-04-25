@@ -175,4 +175,6 @@ Data: It refers to different types of information. For example, variables, alpha
 
 Fuzzy Logic: A mathematical approach used in modern computing. It is base on the analysis of information based on degrees of truth instead of true or false.
 
+Sensor Network: A group of tiny, typically battery-powered devices and wireless infrastructure that monitor and record conditions in many different environments 
 
+Cyberinfrastructure: It consists of computing systems. For example, data storage systems, advanced instruments and data repositories, visualization environments etc.
