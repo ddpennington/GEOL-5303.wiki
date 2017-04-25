@@ -138,3 +138,7 @@ Metadata: Data that contains information about other types of data.
 Scripting: It Refers to the executable section of code that automates a task.
 
 Data Cleaning: It refers to the careful process of changing data to ways it can be used.
+
+Directory: It is a location for storing files on your computer.
+
+Hierarchical file system: A file that organizes data and program files in a top-to-bottom structure.
