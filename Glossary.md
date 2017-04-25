@@ -186,3 +186,5 @@ Shell: It refers to an interactive user interface.The shell is the layer of prog
 Wiki: A website that allows anyone to delete, add, or edit content.
 
 Data wrangling: It is the process of cleaning messy and complex data sets. It is done in order to provide an easy access for data Analisis.
+
+Data Structure: This term refers to the format for organizing and storing data. General data structure types include the array, the file, the record, the table, the tree, and so on.
