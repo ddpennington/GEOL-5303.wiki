@@ -148,3 +148,5 @@ Data Cleaning: It refers to the careful process of changing data to ways it can 
 Directory: It is a location for storing files on your computer.
 
 Hierarchical file system: A file that organizes data and program files in a top-to-bottom structure.
+
+Data: It refers to different types of information. For example, variables, alphanumeric characters, objects etc
